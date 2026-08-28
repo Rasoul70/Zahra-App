@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="همراه زهرا" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23d4a0a0'/%3E%3Cstop offset='100%25' stop-color='%23e8c8c0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='72' font-size='48' text-anchor='middle' font-family='Apple Color Emoji' fill='%23ffffff'%3E💕%3C/text%3E%3C/svg%3E" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <title>همراه زهرا 💕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', -apple-system, 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(145deg, #1a1a2e, #1e2a3a);
+            min-height: 100vh;
+            padding: 16px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 24px;
+            padding-bottom: 40px;
+        }
+
+        .app-container {
+            max-width: 480px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 34px;
+            padding: 24px 20px 20px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+        }
+        .floating-hearts span {
+            position: absolute;
+            display: block;
+            font-size: 18px;
+            animation: floatHeart 12s infinite linear;
+            opacity: 0.04;
+        }
+        .floating-hearts span:nth-child(1) {
+            left: 5%;
+            animation-delay: 0s;
+            font-size: 26px;
+        }
+        .floating-hearts span:nth-child(2) {
+            left: 25%;
+            animation-delay: 2.5s;
+            font-size: 20px;
+        }
+        .floating-hearts span:nth-child(3) {
+            left: 50%;
+            animation-delay: 5s;
+            font-size: 32px;
+        }
+        .floating-hearts span:nth-child(4) {
+            left: 75%;
+            animation-delay: 1.5s;
+            font-size: 24px;
+        }
+        .floating-hearts span:nth-child(5) {
+            left: 90%;
+            animation-delay: 3.5s;
+            font-size: 28px;
+        }
+        .floating-hearts span:nth-child(6) {
+            left: 40%;
+            animation-delay: 6s;
+            font-size: 22px;
+        }
+        @keyframes floatHeart {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.04;
+            }
+            90% {
+                opacity: 0.04;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(720deg) scale(1);
+                opacity: 0;
+            }
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 4px;
+            position: relative;
+            z-index: 1;
+        }
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #d4a0a0, #e8c8c0);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            box-shadow: 0 6px 24px rgba(180, 120, 120, 0.2);
+        }
+        .header h1 {
+            font-size: 22px;
+            font-weight: 800;
+            color: #e0e0e8;
+            letter-spacing: -0.3px;
+        }
+        .header h1 span {
+            background: linear-gradient(90deg, #d4a0a0, #e8c8c0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-badge {
+            background: rgba(200, 160, 160, 0.1);
+            padding: 4px 14px;
+            border-radius: 18px;
+            font-size: 10px;
+            color: #c8a8a8;
+            border: 1px solid rgba(200, 160, 160, 0.06);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .subtitle {
+            color: #7a8498;
+            font-size: 12px;
+            margin-bottom: 18px;
+            padding-right: 60px;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+        .subtitle i {
+            color: #d4a0a0;
+        }
+
+        .love-message-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            min-height: 90px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .love-message-box .msg-label {
+            font-size: 10px;
+            color: #7a8498;
+            margin-bottom: 6px;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+        .love-message-box .msg-label i {
+            color: #d4a0a0;
+        }
+        .love-message-box .love-quote {
+            font-size: 16px;
+            font-weight: 600;
+            color: #d0d0d8;
+            line-height: 1.7;
+            font-style: italic;
+        }
+        .love-message-box .love-quote::before {
+            content: '"';
+            color: #d4a0a0;
+            font-size: 20px;
+            font-style: normal;
+        }
+        .love-message-box .love-quote::after {
+            content: '"';
+            color: #d4a0a0;
+            font-size: 20px;
+            font-style: normal;
+        }
+        .love-message-box .love-author {
+            font-size: 11px;
+            color: #7a8498;
+            margin-top: 4px;
+            font-weight: 300;
+        }
+        .love-message-box .love-footer {
+            margin-top: 8px;
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .love-message-box .love-footer .heart-beat {
+            color: #d4a0a0;
+            animation: heartbeat 1.5s ease-in-out infinite;
+            display: inline-block;
+            font-size: 16px;
+        }
+        .love-message-box .love-footer .love-text {
+            color: #8a8a9a;
+            font-weight: 400;
+            font-size: 12px;
+        }
+        @keyframes heartbeat {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+        .tabs {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 14px;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 4px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            position: relative;
+            z-index: 1;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 9px 6px;
+            border: none;
+            border-radius: 14px;
+            background: transparent;
+            color: #7a8498;
+            font-size: 11px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+        .tab-btn i {
+            font-size: 13px;
+        }
+        .tab-btn.active {
+            background: rgba(200, 160, 160, 0.12);
+            color: #d4a0a0;
+            box-shadow: 0 2px 12px rgba(180, 120, 120, 0.06);
+        }
+        .tab-btn:hover:not(.active) {
+            background: rgba(255, 255, 255, 0.03);
+            color: #aab0c0;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeSlide 0.3s ease;
+            position: relative;
+            z-index: 1;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .input-group {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .input-group input,
+        .input-group select {
+            flex: 1;
+            min-width: 90px;
+            padding: 12px 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.03);
+            color: #d0d0d8;
+            font-size: 13px;
+            outline: none;
+            transition: all 0.3s;
+        }
+        .input-group input:focus,
+        .input-group select:focus {
+            border-color: rgba(200, 160, 160, 0.25);
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .input-group input::placeholder {
+            color: #4a5068;
+        }
+        .input-group select option {
+            background: #1a1a2e;
+            color: #d0d0d8;
+        }
+
+        .btn-add {
+            padding: 12px 18px;
+            border: none;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #d4a0a0, #e0b8b0);
+            color: #1a1a2e;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            white-space: nowrap;
+            min-width: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+        .btn-add:hover {
+            transform: scale(1.03);
+            box-shadow: 0 4px 20px rgba(180, 120, 120, 0.15);
+        }
+        .btn-add:active {
+            transform: scale(0.94);
+        }
+
+        .task-list {
+            list-style: none;
+            margin-top: 4px;
+            max-height: 300px;
+            overflow-y: auto;
+            padding-left: 2px;
+        }
+        .task-list::-webkit-scrollbar {
+            width: 2px;
+        }
+        .task-list::-webkit-scrollbar-thumb {
+            background: rgba(200, 160, 160, 0.25);
+            border-radius: 10px;
+        }
+
+        .task-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 12px 14px;
+            border-radius: 16px;
+            margin-bottom: 6px;
+            border-right: 3px solid rgba(200, 160, 160, 0.25);
+            transition: all 0.3s;
+            gap: 6px;
+            flex-wrap: wrap;
+            border: 1px solid rgba(255, 255, 255, 0.02);
+        }
+        .task-item:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .task-item.done {
+            opacity: 0.35;
+            border-right-color: rgba(120, 180, 150, 0.25);
+        }
+        .task-item.done .task-title {
+            text-decoration: line-through;
+        }
+        .task-item .task-info {
+            flex: 1;
+            min-width: 90px;
+        }
+        .task-item .task-title {
+            font-weight: 500;
+            font-size: 14px;
+            color: #d0d0d8;
+        }
+        .task-item .task-meta {
+            font-size: 10px;
+            color: #4a5068;
+            margin-top: 3px;
+        }
+        .task-item .task-actions {
+            display: flex;
+            gap: 3px;
+        }
+        .task-item .task-actions button {
+            background: none;
+            border: none;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 5px 7px;
+            border-radius: 10px;
+            transition: all 0.2s;
+            color: #4a5068;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .task-item .task-actions button:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .task-item .task-actions .btn-done:hover {
+            color: #78b898;
+            background: rgba(120, 180, 150, 0.05);
+        }
+        .task-item .task-actions .btn-del:hover {
+            color: #d4a0a0;
+            background: rgba(200, 160, 160, 0.05);
+        }
+
+        .special-event {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 18px;
+            padding: 14px 16px;
+            margin-bottom: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s;
+        }
+        .special-event:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .special-event .event-icon {
+            font-size: 28px;
+        }
+        .special-event .event-info {
+            flex: 1;
+        }
+        .special-event .event-title {
+            font-weight: 600;
+            font-size: 14px;
+            color: #d0d0d8;
+        }
+        .special-event .event-desc {
+            font-size: 11px;
+            color: #7a8498;
+        }
+        .special-event .event-date {
+            font-size: 12px;
+            color: #d4a0a0;
+            font-weight: 600;
+            min-width: 60px;
+            text-align: left;
+        }
+        .special-event .event-date.today {
+            color: #e8c8c0;
+            animation: glow 1.2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 8px rgba(200, 160, 160, 0.15);
+            }
+            to {
+                text-shadow: 0 0 20px rgba(200, 160, 160, 0.3);
+            }
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 12px 10px;
+            border-radius: 18px;
+            margin-top: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.02);
+            position: relative;
+            z-index: 1;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .stats .stat-item {
+            text-align: center;
+            flex: 1;
+            min-width: 45px;
+        }
+        .stats .stat-item .stat-number {
+            font-size: 18px;
+            font-weight: 700;
+            color: #d4a0a0;
+            display: block;
+            line-height: 1.2;
+        }
+        .stats .stat-item .stat-label {
+            font-size: 9px;
+            color: #4a5068;
+            font-weight: 400;
+        }
+
+        .empty-msg {
+            text-align: center;
+            color: #4a5068;
+            padding: 24px 0;
+            font-size: 12px;
+        }
+        .empty-msg i {
+            font-size: 28px;
+            display: block;
+            margin-bottom: 8px;
+            color: #2a3048;
+        }
+
+        .toast-msg {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            color: #e0e0e8;
+            padding: 14px 28px;
+            border-radius: 18px;
+            font-weight: 500;
+            font-size: 13px;
+            z-index: 9999;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+            animation: slideUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            max-width: 92%;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateX(-50%) translateY(20px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0) scale(1);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .app-container {
+                padding: 16px 14px 14px;
+                border-radius: 26px;
+            }
+            .header h1 {
+                font-size: 18px;
+            }
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+            .subtitle {
+                font-size: 11px;
+                padding-right: 52px;
+            }
+            .love-message-box .love-quote {
+                font-size: 14px;
+            }
+            .love-message-box {
+                padding: 14px 16px;
+                min-height: 70px;
+            }
+            .input-group input,
+            .input-group select {
+                min-width: 60px;
+                font-size: 12px;
+                padding: 10px 12px;
+            }
+            .btn-add {
+                padding: 10px 14px;
+                font-size: 13px;
+                min-width: 42px;
+            }
+            .task-item {
+                padding: 10px 12px;
+            }
+            .tab-btn {
+                font-size: 10px;
+                padding: 7px 4px;
+                gap: 3px;
+            }
+            .tab-btn i {
+                font-size: 11px;
+            }
+            .special-event .event-icon {
+                font-size: 24px;
+            }
+            .special-event {
+                padding: 12px 14px;
+            }
+            .special-event .event-date {
+                font-size: 11px;
+                min-width: 45px;
+            }
+            .stats .stat-item .stat-number {
+                font-size: 16px;
+            }
+        }
+
+        @supports (padding: max(0px)) {
+            body {
+                padding-left: max(16px, env(safe-area-inset-left));
+                padding-right: max(16px, env(safe-area-inset-right));
+                padding-top: max(20px, env(safe-area-inset-top));
+                padding-bottom: max(30px, env(safe-area-inset-bottom));
+            }
+        }
+
+        button {
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+
+        <div class="floating-hearts">
+            <span>💕</span>
+            <span>❤️</span>
+            <span>💖</span>
+            <span>💗</span>
+            <span>💝</span>
+            <span>💘</span>
+        </div>
+
+        <div class="header">
+            <div class="header-left">
+                <div class="logo-icon">
+                    <i class="fas fa-heart" style="color:#1a1a2e;"></i>
+                </div>
+                <h1><span>همراه</span> زهرا</h1>
+            </div>
+            <div class="header-badge">
+                <i class="fas fa-gift"></i> از محمد
+            </div>
+        </div>
+        <p class="subtitle">
+            <i class="fas fa-heart"></i> برای عزیزترینم، با تمام وجود
+        </p>
+
+        <div class="love-message-box" id="loveMessageBox">
+            <div class="msg-label">
+                <i class="fas fa-heart"></i> پیام از محمد
+            </div>
+            <div class="love-quote" id="loveQuote">عشق یعنی اینکه کسی را همان‌طور که هست دوست داشته باشی</div>
+            <div class="love-author" id="loveAuthor">— جبران خلیل جبران</div>
+            <div class="love-footer">
+                <span class="heart-beat">❤️</span>
+                <span class="love-text">محمد همیشه دوستت داره</span>
+                <span class="heart-beat">❤️</span>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="daily">
+                <i class="fas fa-sun"></i> امروز
+            </button>
+            <button class="tab-btn" data-tab="events">
+                <i class="fas fa-calendar-heart"></i> رویدادها
+            </button>
+            <button class="tab-btn" data-tab="done">
+                <i class="fas fa-check-circle"></i> انجام‌ها
+            </button>
+        </div>
+
+        <div id="daily" class="tab-panel active">
+            <div class="input-group">
+                <input type="text" id="dailyInput" placeholder="کاری که می‌خواهی امروز انجام بدی..." />
+                <select id="dailyPriority">
+                    <option value="عادی">🟢 عادی</option>
+                    <option value="مهم">🟡 مهم</option>
+                    <option value="فوری">🔴 فوری</option>
+                </select>
+                <button class="btn-add" id="addDaily">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+            <ul class="task-list" id="dailyList"></ul>
+        </div>
+
+        <div id="events" class="tab-panel">
+            <div style="margin-bottom:10px;">
+                <div class="special-event" id="zahraBirthdayEvent">
+                    <div class="event-icon">🎂</div>
+                    <div class="event-info">
+                        <div class="event-title">تولد زهرا</div>
+                        <div class="event-desc">۲۰ مارس — محمد عاشقانه تبریک می‌گه</div>
+                    </div>
+                    <div class="event-date" id="zahraCountdown">--</div>
+                </div>
+
+                <div class="special-event" id="mohammadBirthdayEvent">
+                    <div class="event-icon">🎉</div>
+                    <div class="event-info">
+                        <div class="event-title">تولد محمد</div>
+                        <div class="event-desc">۲ سپتامبر — زهرا تبریک بگه</div>
+                    </div>
+                    <div class="event-date" id="mohammadCountdown">--</div>
+                </div>
+
+                <div class="special-event" id="anniversaryEvent">
+                    <div class="event-icon">💍</div>
+                    <div class="event-info">
+                        <div class="event-title">سالگرد ازدواج</div>
+                        <div class="event-desc">۱۳ آگوست — روز پیوند دل‌ها</div>
+                    </div>
+                    <div class="event-date" id="anniversaryCountdown">--</div>
+                </div>
+            </div>
+
+            <div style="background:rgba(255,255,255,0.02);border-radius:16px;padding:14px 16px;border:1px solid rgba(255,255,255,0.02);text-align:center;">
+                <p style="color:#7a8498;font-size:12px;">
+                    <i class="fas fa-heart" style="color:#d4a0a0;"></i>
+                    هر روز عاشق‌تر از دیروز
+                    <i class="fas fa-heart" style="color:#d4a0a0;"></i>
+                </p>
+            </div>
+        </div>
+
+        <div id="done" class="tab-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+                <span style="color:#7a8498;font-size:12px;">
+                    <i class="fas fa-history"></i> کارهای انجام‌شده
+                </span>
+                <button class="btn-add" id="clearDone" style="padding:6px 14px;font-size:11px;min-width:auto;background:rgba(200,160,160,0.06);color:#d4a0a0;border:1px solid rgba(200,160,160,0.04);box-shadow:none;">
+                    <i class="fas fa-trash-alt"></i> پاک کردن
+                </button>
+            </div>
+            <ul class="task-list" id="doneList"></ul>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number" id="pendingCount">0</span>
+                <span class="stat-label"><i class="fas fa-clock"></i> مانده</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="doneCount">0</span>
+                <span class="stat-label"><i class="fas fa-check"></i> انجام</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="loveCount">0</span>
+                <span class="stat-label"><i class="fas fa-heart"></i> پیام عشق</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================================
+        //  تاریخ میلادی — ساده، دقیق، بدون خطا
+        // ============================================================
+        const EVENTS = {
+            ZAHRA_BIRTHDAY: { month: 2, day: 20 }, // ۲۰ مارس
+            MOHAMMAD_BIRTHDAY: { month: 8, day: 2 }, // ۲ سپتامبر
+            ANNIVERSARY: { month: 7, day: 13 } // ۱۳ آگوست
+        };
+
+        function getDaysUntil(month, day) {
+            const now = new Date();
+            let targetDate = new Date(now.getFullYear(), month, day);
+
+            if (targetDate < now) {
+                targetDate.setFullYear(targetDate.getFullYear() + 1);
+            }
+
+            const diff = Math.ceil((targetDate - now) / (1000 * 60 * 60 * 24));
+            return diff;
+        }
+
+        function isToday(month, day) {
+            const now = new Date();
+            return now.getMonth() === month && now.getDate() === day;
+        }
+
+        // ============================================================
+        //  لیست جملات عاشقانه (۶۰ جمله)
+        // ============================================================
+        const loveQuotes = [
+            { text: "عشق یعنی اینکه کسی را همان‌طور که هست دوست داشته باشی", author: "جبران خلیل جبران" },
+            { text: "تنها با قلبی که می‌تپد می‌توان عشق را درک کرد", author: "مولانا" },
+            { text: "عشق تنها پاسخی است که به تنهایی سؤال را حل می‌کند", author: "توماس مرتون" },
+            { text: "زندگی بدون عشق مانند درختی است که گل نمی‌دهد", author: "جبران خلیل جبران" },
+            { text: "عشق یعنی بخشش بی‌چون و چرای اشتباهات", author: "پائولو کوئلیو" },
+            { text: "هرچه بیشتر عشق بورزی، بیشتر زنده‌ای", author: "لئو تولستوی" },
+            { text: "عشق یعنی دیدن معجزه‌ها در چیزهای معمولی", author: "مادر ترزا" },
+            { text: "تنها عشق است که می‌تواند تاریکی را روشن کند", author: "مارتین لوتر کینگ" },
+            { text: "عشق یعنی اینکه برای دیگری بودن را انتخاب کنی", author: "اریک فروم" },
+            { text: "مهربانی زبان نابینایان و عشق زبان ناشنوایان است", author: "ساموئل جانسون" },
+            { text: "عشق تنها نیرویی است که می‌تواند دشمن را به دوست تبدیل کند", author: "مارتین لوتر کینگ" },
+            { text: "هر روز با عشق زندگی کن، چون فردا ممکن است نباشد", author: "گاندی" },
+            { text: "عشق یعنی پیدا کردن کسی که روح تو را می‌شناسد", author: "افلاطون" },
+            { text: "زیباترین چیزهای دنیا را نمی‌توان دید، فقط با قلب حس کرد", author: "آنتوان دوسنت‌اگزوپری" },
+            { text: "عشق یعنی اینکه با تمام وجود برای کسی باشی", author: "نلسون ماندلا" },
+            { text: "عشق تنها چیزی است که با بخشیدن بیشتر می‌شود", author: "ارسطو" },
+            { text: "دل‌های بزرگ، عشق‌های بزرگ دارند", author: "ویکتور هوگو" },
+            { text: "عشق یعنی نفس کشیدن برای کسی دیگر", author: "پائولو کوئلیو" },
+            { text: "تنها راه شناخت عشق، زیستن با آن است", author: "مولانا" },
+            { text: "عشق نیرویی است که جهان را به حرکت درمی‌آورد", author: "آلبرت اینشتین" },
+            { text: "زیباترین لبخندها از عشق می‌آیند", author: "چارلی چاپلین" },
+            { text: "عشق یعنی دیدن خوبی‌ها حتی در بدترین روزها", author: "دالایی لاما" },
+            { text: "هر لحظه با عشق زندگی کن تا ابدی شوی", author: "حافظ" },
+            { text: "عشق یعنی بخشیدن بدون منت گذاشتن", author: "مولانا" },
+            { text: "تنها عشق است که می‌تواند زخم‌ها را التیام بخشد", author: "سهراب سپهری" },
+            { text: "عشق یعنی بودن در کنار کسی حتی وقتی سخت است", author: "فروغ فرخزاد" },
+            { text: "زندگی با عشق معنا پیدا می‌کند", author: "سارتر" },
+            { text: "عشق یعنی اینکه برای کسی ارزش قائل شوی", author: "ارسطو" },
+            { text: "دوست داشتن یعنی ندیدن عیب‌های کسی", author: "ویلیام شکسپیر" },
+            { text: "عشق یعنی تمام شدن در دیگری", author: "مولانا" },
+            { text: "عشق یعنی اینکه کسی را به خاطر بودنش دوست داشته باشی", author: "پائولو کوئلیو" },
+            { text: "زیباترین هدیه زندگی عشق است", author: "گاندی" },
+            { text: "عشق یعنی اینکه برای کسی دعا کنی حتی وقتی نیست", author: "مادر ترزا" },
+            { text: "تنها با عشق می‌توان از تنهایی رهایی یافت", author: "اریک فروم" },
+            { text: "عشق یعنی اینکه کسی را در آینهٔ قلب خود ببینی", author: "جبران خلیل جبران" },
+            { text: "مهربانی عشق است در لباس عمل", author: "آلبرت شوایتزر" },
+            { text: "عشق یعنی اینکه برای کسی بودن را انتخاب کنی", author: "ویکتور فرانکل" },
+            { text: "قلب عاشق هرگز پیر نمی‌شود", author: "سعدی" },
+            { text: "عشق یعنی بی‌قید و شرط دوست داشتن", author: "کارل راجرز" },
+            { text: "زندگی با عشق، زندگی با معناست", author: "تولستوی" },
+            { text: "عشق یعنی دیدن نوری که دیگران نمی‌بینند", author: "هلن کلر" },
+            { text: "عشق یعنی بودن در لحظه‌ها", author: "اُشو" },
+            { text: "دوست داشتن یعنی از خود گذشتن", author: "حافظ" },
+            { text: "عشق یعنی اینکه کسی را درک کنی حتی وقتی حرف نمی‌زند", author: "مولانا" },
+            { text: "عشق یعنی شکفتن در کنار کسی", author: "سهراب سپهری" },
+            { text: "تنها عشق است که می‌تواند از دیوارهای سردرد عبور کند", author: "پائولو کوئلیو" },
+            { text: "عشق یعنی اینکه برای کسی بهترین باشی", author: "نلسون ماندلا" },
+            { text: "زندگی بدون عشق مانند گلبرگ بدون بوست", author: "گاندی" },
+            { text: "عشق یعنی دیدن زیبایی در چشمان کسی", author: "ویکتور هوگو" },
+            { text: "عشق یعنی اینکه کسی را همان‌گونه که هست بپذیری", author: "اریک فروم" },
+            { text: "عشق یعنی باور داشتن به کسی حتی وقتی خودش باور ندارد", author: "پائولو کوئلیو" },
+            { text: "عشق یعنی بودن در کنار کسی در اوج و حضیض", author: "مولانا" },
+            { text: "عشق یعنی انتخاب کردن دوباره و دوباره", author: "اریک فروم" },
+            { text: "عشق یعنی دیدن فردایی روشن در چشمان کسی", author: "حافظ" },
+            { text: "عشق یعنی خانه بودن در قلب کسی", author: "سهراب سپهری" },
+            { text: "عشق یعنی بیدار شدن با فکر کسی و خوابیدن با یاد او", author: "فروغ فرخزاد" },
+            { text: "عشق یعنی گذشتن از خود برای رسیدن به ما", author: "جبران خلیل جبران" },
+            { text: "عشق یعنی شنیدن صدای قلب کسی در سکوت شب", author: "مولانا" },
+            { text: "عشق یعنی دستی که هرگز رهایت نمی‌کند", author: "پائولو کوئلیو" },
+            { text: "عشق یعنی دیدن جهان از نگاه کسی که دوستش داری", author: "گاندی" }
+        ];
+
+        // ============================================================
+        //  داده‌ها
+        // ============================================================
+        let data = {
+            daily: [],
+            done: [],
+            loveIndex: 0,
+            lastLoveDate: '',
+            lastLoveHour: -1
+        };
+
+        function loadData() {
+            const saved = localStorage.getItem('zahraManagerData');
+            if (saved) {
+                try {
+                    const parsed = JSON.parse(saved);
+                    data = parsed;
+                } catch (e) {
+                    console.warn('داده خراب، ریست شد');
+                }
+            }
+            if (!data.loveIndex || data.loveIndex >= loveQuotes.length) {
+                data.loveIndex = 0;
+            }
+        }
+
+        function saveData() {
+            localStorage.setItem('zahraManagerData', JSON.stringify(data));
+            updateStats();
+        }
+
+        function genId() {
+            return Date.now() + '_' + Math.random().toString(36).slice(2, 6);
+        }
+
+        // ============================================================
+        //  رندرینگ
+        // ============================================================
+        function renderDaily() {
+            const list = document.getElementById('dailyList');
+            if (data.daily.length === 0) {
+                list.innerHTML = `<div class="empty-msg"><i class="fas fa-heart"></i> امروز کاری برای انجام نداری</div>`;
+                return;
+            }
+            list.innerHTML = data.daily.map(t => `
+                        <li class="task-item">
+                            <div class="task-info">
+                                <div class="task-title">${t.title}</div>
+                                <div class="task-meta">
+                                    <span style="color:${t.priority === 'فوری' ? '#d4a0a0' : t.priority === 'مهم' ? '#d4b880' : '#4a5068'};">${t.priority || 'عادی'}</span>
+                                    <span style="margin-right:8px;"><i class="far fa-clock"></i> ${t.time || ''}</span>
+                                </div>
+                            </div>
+                            <div class="task-actions">
+                                <button class="btn-done" onclick="doneDaily('${t.id}')" title="انجام شد">
+                                    <i class="fas fa-check"></i>
+                                </button>
+                                <button class="btn-del" onclick="delDaily('${t.id}')" title="حذف">
+                                    <i class="fas fa-trash-alt"></i>
+                                </button>
+                            </div>
+                        </li>
+                    `).join('');
+        }
+
+        function renderDone() {
+            const list = document.getElementById('doneList');
+            if (data.done.length === 0) {
+                list.innerHTML = `<div class="empty-msg"><i class="fas fa-check-circle"></i> هنوز کاری انجام ندادی</div>`;
+                return;
+            }
+            list.innerHTML = data.done.map(t => `
+                        <li class="task-item done">
+                            <div class="task-info">
+                                <div class="task-title">${t.title}</div>
+                                <div class="task-meta">
+                                    <span><i class="fas fa-check-circle" style="color:#78b898;"></i> ${t.doneAt || ''}</span>
+                                </div>
+                            </div>
+                            <div class="task-actions">
+                                <button class="btn-del" onclick="delDone('${t.id}')" title="حذف">
+                                    <i class="fas fa-trash-alt"></i>
+                                </button>
+                            </div>
+                        </li>
+                    `).join('');
+        }
+
+        function updateStats() {
+            document.getElementById('pendingCount').textContent = data.daily.length;
+            document.getElementById('doneCount').textContent = data.done.length;
+            document.getElementById('loveCount').textContent = Math.floor(data.loveIndex / 24) + 1;
+        }
+
+        function updateEvents() {
+            // تولد زهرا (۲۰ مارس)
+            const zahraDays = getDaysUntil(EVENTS.ZAHRA_BIRTHDAY.month, EVENTS.ZAHRA_BIRTHDAY.day);
+            const zahraEl = document.getElementById('zahraCountdown');
+            if (isToday(EVENTS.ZAHRA_BIRTHDAY.month, EVENTS.ZAHRA_BIRTHDAY.day)) {
+                zahraEl.textContent = '🎂 امروز!';
+                zahraEl.className = 'event-date today';
+                showRomanticNotification('🎂 تولدت مبارک عزیزترینم! 💕',
+                    'زهرا جان، محمد با تمام وجود عاشقته و امروز روز تو رو تبریک می‌گه. هر لحظه‌ات پر از عشق و شادی باد! ❤️');
+            } else if (zahraDays === 1) {
+                zahraEl.textContent = '⏰ فردا';
+                zahraEl.className = 'event-date';
+                zahraEl.style.color = '#d4b880';
+            } else {
+                zahraEl.textContent = `${zahraDays} روز`;
+                zahraEl.className = 'event-date';
+                zahraEl.style.color = '#7a8498';
+            }
+
+            // تولد محمد (۲ سپتامبر)
+            const mohammadDays = getDaysUntil(EVENTS.MOHAMMAD_BIRTHDAY.month, EVENTS.MOHAMMAD_BIRTHDAY.day);
+            const mohammadEl = document.getElementById('mohammadCountdown');
+            if (isToday(EVENTS.MOHAMMAD_BIRTHDAY.month, EVENTS.MOHAMMAD_BIRTHDAY.day)) {
+                mohammadEl.textContent = '🎉 امروز!';
+                mohammadEl.className = 'event-date today';
+                mohammadEl.style.color = '#78b898';
+                showRomanticNotification('🎉 تولد محمد مبارک! 💙',
+                    'زهرا جان، امروز روز تولد محمده! بهش تبریک بگو و بهش بگو چقدر دوستش داری ❤️');
+            } else if (mohammadDays === 1) {
+                mohammadEl.textContent = '⏰ فردا';
+                mohammadEl.className = 'event-date';
+                mohammadEl.style.color = '#d4b880';
+            } else {
+                mohammadEl.textContent = `${mohammadDays} روز`;
+                mohammadEl.className = 'event-date';
+                mohammadEl.style.color = '#7a8498';
+            }
+
+            // سالگرد ازدواج (۱۳ آگوست)
+            const annivDays = getDaysUntil(EVENTS.ANNIVERSARY.month, EVENTS.ANNIVERSARY.day);
+            const annivEl = document.getElementById('anniversaryCountdown');
+            if (isToday(EVENTS.ANNIVERSARY.month, EVENTS.ANNIVERSARY.day)) {
+                annivEl.textContent = '💍 امروز!';
+                annivEl.className = 'event-date today';
+                annivEl.style.color = '#d4b880';
+                showRomanticNotification('💍 سالگرد ازدواجتون مبارک!',
+                    'زهرا و محمد عزیز، روزی که قلب‌ها به هم پیوست، پر از عشق و خاطرات زیبا. سالگردتون خجسته باد! ❤️💕');
+            } else if (annivDays === 1) {
+                annivEl.textContent = '⏰ فردا';
+                annivEl.className = 'event-date';
+                annivEl.style.color = '#d4b880';
+            } else {
+                annivEl.textContent = `${annivDays} روز`;
+                annivEl.className = 'event-date';
+                annivEl.style.color = '#7a8498';
+            }
+        }
+
+        // ============================================================
+        //  پیام عاشقانه
+        // ============================================================
+        function updateLoveMessage(forceNew = false) {
+            const now = new Date();
+            const currentHour = now.getHours();
+            const today = now.toLocaleDateString('fa-IR');
+
+            if (forceNew || data.lastLoveDate !== today || data.lastLoveHour !== currentHour) {
+                if (data.lastLoveDate !== today) {
+                    data.lastLoveDate = today;
+                }
+                data.lastLoveHour = currentHour;
+                data.loveIndex = (data.loveIndex + 1) % loveQuotes.length;
+                saveData();
+            }
+
+            const quote = loveQuotes[data.loveIndex];
+            document.getElementById('loveQuote').textContent = quote.text;
+            document.getElementById('loveAuthor').textContent = `— ${quote.author}`;
+
+            if (forceNew) {
+                showRomanticNotification('💕 پیام عاشقانه از محمد', `"${quote.text}" — ${quote.author}`);
+            }
+        }
+
+        // ============================================================
+        //  اعلان‌ها
+        // ============================================================
+        function showRomanticNotification(title, body) {
+            if (Notification.permission === 'granted') {
+                new Notification('💕 همراه زهرا', {
+                    body: body,
+                    icon: 'data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Cdefs%3E%3ClinearGradient id=\'g\' x1=\'0%25\' y1=\'0%25\' x2=\'100%25\' y2=\'100%25\'%3E%3Cstop offset=\'0%25\' stop-color=\'%23d4a0a0\'/%3E%3Cstop offset=\'100%25\' stop-color=\'%23e8c8c0\'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=\'100\' height=\'100\' rx=\'22\' fill=\'url(%23g)\'/%3E%3Ctext x=\'50\' y=\'72\' font-size=\'48\' text-anchor=\'middle\' font-family=\'Apple Color Emoji\' fill=\'%23ffffff\'%3E💕%3C/text%3E%3C/svg%3E'
+                });
+            }
+            showToast(`💕 ${title}\n${body}`);
+        }
+
+        function showToast(msg) {
+            const old = document.querySelector('.toast-msg');
+            if (old) old.remove();
+            const div = document.createElement('div');
+            div.className = 'toast-msg';
+            div.innerHTML = `<i class="fas fa-heart" style="font-size:16px;color:#d4a0a0;"></i> ${msg}`;
+            document.body.appendChild(div);
+            setTimeout(() => {
+                div.style.opacity = '0';
+                div.style.transform = 'translateX(-50%) translateY(20px) scale(0.95)';
+                div.style.transition = 'all 0.3s';
+                setTimeout(() => div.remove(), 350);
+            }, 5000);
+        }
+
+        // ============================================================
+        //  عملیات‌ها
+        // ============================================================
+        function addDaily() {
+            const input = document.getElementById('dailyInput');
+            const priority = document.getElementById('dailyPriority').value;
+            const title = input.value.trim();
+            if (!title) {
+                showToast('💕 لطفاً عنوان کار را وارد کن');
+                return;
+            }
+            data.daily.push({
+                id: genId(),
+                title,
+                priority,
+                time: new Date().toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }),
+                done: false
+            });
+            input.value = '';
+            saveData();
+            renderDaily();
+            showToast(`✅ "${title}" ثبت شد!`);
+        }
+
+        function delDaily(id) {
+            data.daily = data.daily.filter(t => t.id !== id);
+            saveData();
+            renderDaily();
+        }
+
+        function doneDaily(id) {
+            const task = data.daily.find(t => t.id === id);
+            if (task) {
+                data.done.push({
+                    id: genId(),
+                    title: task.title,
+                    doneAt: new Date().toLocaleString('fa-IR')
+                });
+                data.daily = data.daily.filter(t => t.id !== id);
+                saveData();
+                renderDaily();
+                renderDone();
+                showToast(`🎉 "${task.title}" انجام شد!`);
+            }
+        }
+
+        function delDone(id) {
+            data.done = data.done.filter(t => t.id !== id);
+            saveData();
+            renderDone();
+        }
+
+        document.getElementById('clearDone').addEventListener('click', () => {
+            if (data.done.length === 0) {
+                showToast('📭 لیست انجام‌ها خالیه');
+                return;
+            }
+            if (confirm('❤️ مطمئنی می‌خوای همه رو پاک کنی؟')) {
+                data.done = [];
+                saveData();
+                renderDone();
+                showToast('🗑️ تاریخچه پاک شد');
+            }
+        });
+
+        // ============================================================
+        //  تب‌ها
+        // ============================================================
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const target = this.dataset.tab;
+                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+                document.getElementById(target).classList.add('active');
+            });
+        });
+
+        // ============================================================
+        //  اتصال دکمه‌ها
+        // ============================================================
+        document.getElementById('addDaily').addEventListener('click', addDaily);
+        document.getElementById('dailyInput').addEventListener('keydown', e => { if (e.key === 'Enter') addDaily(); });
+
+        // ============================================================
+        //  مجوز اعلان
+        // ============================================================
+        if ('Notification' in window && Notification.permission === 'default') {
+            Notification.requestPermission();
+        }
+
+        // ============================================================
+        //  بارگذاری
+        // ============================================================
+        loadData();
+        renderDaily();
+        renderDone();
+        updateStats();
+        updateEvents();
+
+        const initialQuote = loveQuotes[data.loveIndex % loveQuotes.length];
+        document.getElementById('loveQuote').textContent = initialQuote.text;
+        document.getElementById('loveAuthor').textContent = `— ${initialQuote.author}`;
+
+        // ============================================================
+        //  خوش‌آمدگویی
+        // ============================================================
+        setTimeout(() => {
+            const pending = data.daily.length;
+            if (pending > 0) {
+                showToast(`💕 امروز ${pending} کار داری! موفق باشی ❤️`);
+            } else {
+                showToast(`💕 سلام عزیزترینم! محمد همیشه دوستت داره ❤️`);
+            }
+        }, 1200);
+
+        // ============================================================
+        //  تایمرها
+        // ============================================================
+        setInterval(() => {
+            updateLoveMessage(true);
+        }, 3600000);
+
+        setInterval(() => {
+            updateEvents();
+        }, 300000);
+
+        setInterval(() => {
+            if (isToday(EVENTS.ZAHRA_BIRTHDAY.month, EVENTS.ZAHRA_BIRTHDAY.day)) {
+                showRomanticNotification('🎂 تولدت مبارک عزیزترینم! 💕',
+                    'زهرا جان، محمد با تمام وجود عاشقته و امروز روز تو رو تبریک می‌گه. هر لحظه‌ات پر از عشق و شادی باد! ❤️');
+            }
+            if (isToday(EVENTS.MOHAMMAD_BIRTHDAY.month, EVENTS.MOHAMMAD_BIRTHDAY.day)) {
+                showRomanticNotification('🎉 تولد محمد مبارک! 💙',
+                    'زهرا جان، امروز روز تولد محمده! بهش تبریک بگو و بهش بگو چقدر دوستش داری ❤️');
+            }
+            if (isToday(EVENTS.ANNIVERSARY.month, EVENTS.ANNIVERSARY.day)) {
+                showRomanticNotification('💍 سالگرد ازدواجتون مبارک!',
+                    'زهرا و محمد عزیز، روزی که قلب‌ها به هم پیوست، پر از عشق و خاطرات زیبا. سالگردتون خجسته باد! ❤️💕');
+            }
+        }, 600000);
+
+        console.log('💕 همراه زهرا — برای عزیزترینم ❤️');
+        console.log('📅 تاریخ امروز:', new Date().toLocaleDateString('en-US'));
+        console.log('📅 روزهای مانده تا تولد محمد (۲ سپتامبر):', getDaysUntil(8, 2));
+        console.log('📅 روزهای مانده تا تولد زهرا (۲۰ مارس):', getDaysUntil(2, 20));
+        console.log('📅 روزهای مانده تا سالگرد (۱۳ آگوست):', getDaysUntil(7, 13));
+    </script>
+</body>
+</html>
